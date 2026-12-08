@@ -42,9 +42,23 @@
 
 Current source verification and release gates: [October 9 change set](docs/change-set-2026-10-09.md). Historical live receipts are indexed in `docs/gui-verification.md`; source tests do not refresh them.
 
-## Umbra CLI entry point
+## Umbra CLI
 
 Read [DEVELOPMENT.md](DEVELOPMENT.md) for this repository's exact Umbra CLI
-source actions and routed-preview availability. Use its stable component ID
-`axio/analyst`; installs remain in the owned recipe's install root. Preserve
+source actions and routed-preview availability.
+Check and build from this checkout with `umbra products --root . check axio/analyst`
+(and `build`). Its stable component ID is `axio/analyst`; installs remain in the owned recipe's install root. Preserve
 all existing native, provider, data, publication and production constraints.
+
+## Docs
+
+This repository's notes are in the Umbral vault (`~/umbral/vault`), not in
+this repository. Start at its component note, then the brand's home note:
+
+1. `~/umbral/vault/umbra-ninja/components/analyst/Umbra Ninja Analyst.md`: what this
+   repository is, where it runs and how it's released.
+2. `~/umbral/vault/umbra-ninja/Umbra Ninja.md`: the brand and its other components.
+
+Without the vault on this machine, the same paths are in
+[umbra-ninja/docs](https://github.com/umbra-ninja/docs). Find any note with
+`python3 ~/umbral/vault/handbook/tools/find-note.py <component-id or name>`.
